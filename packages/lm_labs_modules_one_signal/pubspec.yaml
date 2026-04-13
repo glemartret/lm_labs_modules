@@ -1,0 +1,25 @@
+name: lm_labs_modules_one_signal
+description: "A new Flutter package project."
+version: 0.0.1
+
+environment:
+  sdk: ">=3.11.0 <4.0.0"
+  flutter: ">=3.41.0"
+
+resolution: workspace
+
+dependencies:
+  flutter:
+    sdk: flutter
+  lm_labs_modules_core: any
+  lm_labs_modules_supabase: any
+  onesignal_flutter: ^5.3.4
+  riverpod: ^3.2.1
+  riverpod_annotation: ^4.0.2
+
+dev_dependencies:
+  build_runner: ^2.11.1
+  flutter_test:
+    sdk: flutter
+  riverpod_generator: ^4.0.3
+  riverpod_lint: ^3.1.3

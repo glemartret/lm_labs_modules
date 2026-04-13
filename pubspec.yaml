@@ -1,0 +1,23 @@
+name: lm_labs_modules
+publish_to: none
+
+environment:
+  sdk: ">=3.11.0 <4.0.0"
+
+workspace:
+  - packages/lm_labs_modules_core
+  - packages/lm_labs_modules_local_notifications
+  - packages/lm_labs_modules_one_signal
+  - packages/lm_labs_modules_revenue_cat
+  - packages/lm_labs_modules_secure_storage
+  - packages/lm_labs_modules_shared_preferences
+  - packages/lm_labs_modules_supabase
+
+dev_dependencies:
+  lm_labs_flutter_lints: ^1.0.0
+
+dependency_overrides:
+  lm_labs_flutter_lints:
+    path: ../lm_labs_flutter_lints
+  lm_labs_utils:
+    path: ../lm_labs_utils

@@ -1,0 +1,24 @@
+name: lm_labs_modules_shared_preferences
+description: "A new Flutter package project."
+version: 0.0.1
+
+environment:
+  sdk: ">=3.11.0 <4.0.0"
+  flutter: ">=3.41.0"
+
+resolution: workspace
+
+dependencies:
+  flutter:
+    sdk: flutter
+  lm_labs_modules_core: any
+  riverpod: ^3.2.1
+  riverpod_annotation: ^4.0.2
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  build_runner: ^2.11.1
+  flutter_test:
+    sdk: flutter
+  riverpod_generator: ^4.0.3
+  riverpod_lint: ^3.1.3
